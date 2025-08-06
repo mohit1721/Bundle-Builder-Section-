@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bundle Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>Buy 3 and Save 30%</h1>
+      <p>Select 3 or more products to unlock <strong>30% off</strong>.</p>
+    </header>
+
+    <section class="content">
+      <!-- Product Grid -->
+      <section class="products" id="products">
+        <!-- Cards will be injected by JS or you can hardcode them -->
+      </section>
+
+      <!-- Sidebar -->
+      <aside class="bundle-sidebar" id="sidebar" aria-live="polite">
+        <div class="sidebar-card">
+          <h2>Your Bundle</h2>
+
+          <!-- Progress -->
+          <div class="progress-wrap">
+            <div class="progress-label"><span id="selectedCount">0</span> / <span id="goalCount">6</span> selected</div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="progressFill" style="width:0%"></div>
+            </div>
+          </div>
+
+          <!-- Selected items list -->
+          <ul class="selected-list" id="selectedList">
+            <li class="empty">No items added yet.</li>
+          </ul>
+
+          <!-- Price summary -->
+          <div class="summary">
+            <div class="row"><span>Subtotal</span><span id="subtotal">₹0.00</span></div>
+            <div class="row discount-row" id="discountRow" hidden>
+              <span>Bundle Discount (30%)</span><span id="discountAmt">-₹0.00</span>
+            </div>
+            <div class="row total-row"><strong>Total</strong><strong id="total">₹0.00</strong></div>
+          </div>
+
+          <button id="addBundleBtn" class="cta" disabled>Add Bundle to Cart</button>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
